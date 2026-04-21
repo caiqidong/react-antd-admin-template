@@ -1,23 +1,39 @@
 {
   "name": "react-antd-admin-template",
-  "private": true,
-  "version": "0.0.0",
+  "private": false,
+  "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --mode test",
+    "dev:prod": "vite --mode prod",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@ant-design/icons": "^6.1.1",
+    "@react-antd-admin-template/axios": "workspace:*",
+    "@react-antd-admin-template/color": "workspace:*",
+    "@react-antd-admin-template/materials": "workspace:*",
+    "@react-antd-admin-template/utils": "workspace:*",
+    "ahooks": "^3.8.4",
+    "antd": "^6.3.6",
+    "clsx": "^2.1.1",
+    "dayjs": "^1.11.20",
+    "i18next": "^26.0.6",
     "react": "^19.2.5",
-    "react-dom": "^19.2.5"
+    "react-dom": "^19.2.5",
+    "react-i18next": "^17.0.4",
+    "react-router-dom": "^7.14.1",
+    "zustand": "^5.0.12"
   },
   "devDependencies": {
     "@babel/core": "^7.29.0",
     "@eslint/js": "^9.39.4",
+    "@react-antd-admin-template/scripts": "workspace:*",
     "@rolldown/plugin-babel": "^0.2.3",
     "@types/babel__core": "^7.20.5",
+    "@types/crypto-js": "^4.2.2",
     "@types/node": "^24.12.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
@@ -27,9 +43,11 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.5.0",
+    "json5": "^2.2.3",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.58.2",
+    "unplugin-icons": "^23.0.1",
     "vite": "^8.0.9"
   },
-  "packageManager": "pnpm@10.32.1+sha512.a706938f0e89ac1456b6563eab4edf1d1faf3368d1191fc5c59790e96dc918e4456ab2e67d613de1043d2e8c81f87303e6b40d4ffeca9df15ef1ad567348f2be"
+  "packageManager": "pnpm@10.33.0"
 }

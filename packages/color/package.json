@@ -1,0 +1,16 @@
+{
+  "name": "@react-antd-admin-template/color",
+  "version": "0.0.1",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "typesVersions": {
+    "*": {
+      "*": ["./src/*"]
+    }
+  },
+  "dependencies": {
+    "@react-antd-admin-template/utils": "workspace:*",
+    "colord": "2.9.3"
+  }
+}

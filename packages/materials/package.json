@@ -1,0 +1,16 @@
+{
+  "name": "@react-antd-admin-template/materials",
+  "version": "0.0.1",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "typesVersions": {
+    "*": {
+      "*": ["./src/*"]
+    }
+  },
+  "dependencies": {
+    "@react-antd-admin-template/utils": "workspace:*",
+    "simplebar-react": "3.3.0"
+  }
+}
